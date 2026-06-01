@@ -7,13 +7,13 @@
 
 //vendor
 // vendor/datepicker
-@import '../node_modules/eonasdan-bootstrap-datetimepicker/src/sass/bootstrap-datetimepicker-build';
+@import 'eonasdan-bootstrap-datetimepicker/src/sass/bootstrap-datetimepicker-build';
 // vendor/bootstrap-select
-@import '../node_modules/bootstrap-select/sass/bootstrap-select';
+@import 'bootstrap-select/sass/bootstrap-select';
 // vendor/bootstrap-ms (_bootstrap_custom.scss)
-@import '../node_modules/bootstrap-grid-ms/scss/bootstrap-grid-ms';
+@import 'bootstrap-grid-ms/scss/bootstrap-grid-ms';
 // extra
-@import '../node_modules/font-awesome/scss/font-awesome';
+@import 'font-awesome-4/scss/font-awesome';
 
 //partials
 @import 'partials/baseline';
